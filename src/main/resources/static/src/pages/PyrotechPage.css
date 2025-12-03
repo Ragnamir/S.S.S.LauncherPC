@@ -1,0 +1,199 @@
+.pyrotech-page {
+  padding: 20px 0;
+}
+
+.pyrotech-header {
+  margin-bottom: 20px;
+}
+
+.pyrotech-header h2 {
+  margin-bottom: 16px;
+}
+
+.readiness-indicator {
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+}
+
+.readiness-indicator .indicator-text {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.readiness-indicator .indicator-details {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.readiness-indicator.ok {
+  background-color: #e6f4ea;
+  border-color: #28a745;
+  color: #1e7e34;
+}
+
+.readiness-indicator.error {
+  background-color: #fdecea;
+  border-color: #dc3545;
+  color: #842029;
+}
+
+.readiness-indicator.idle {
+  background-color: #f8f9fa;
+  border-color: #ced4da;
+  color: #495057;
+}
+
+.pyrotech-content {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+}
+
+.right-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.channel-matrix-container {
+  padding: 12px;
+}
+
+.launch-queue {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 16px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.launch-queue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.launch-queue-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.launch-queue-header span {
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.launch-queue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.launch-queue-item {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f3f5;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.launch-queue-item:last-child {
+  border-bottom: none;
+}
+
+.launch-queue-item.next-launch {
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding-left: 12px;
+  margin-left: -8px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(255, 193, 7, 0.2);
+  position: relative;
+  font-weight: 600;
+}
+
+.launch-queue-item.next-launch::before {
+  content: '▶';
+  position: absolute;
+  left: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ffc107;
+  font-size: 10px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.launch-queue-item.past-launch {
+  opacity: 0.5;
+  background-color: #f8f9fa;
+}
+
+.launch-queue-item.past-launch .launch-queue-time {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.launch-queue-time {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+.launch-queue-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.launch-queue-launcher {
+  font-weight: 600;
+}
+
+.launch-queue-comment {
+  font-size: 14px;
+  color: #495057;
+}
+
+.launch-queue-empty {
+  padding: 12px 0;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+.no-program-message {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 2px dashed #dee2e6;
+}
+
+.no-program-message p {
+  font-size: 18px;
+  color: #6c757d;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .pyrotech-content {
+    grid-template-columns: 1fr;
+  }
+
+  .right-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .launch-queue {
+    max-height: none;
+    order: 2;
+  }
+}
+

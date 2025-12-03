@@ -1,0 +1,60 @@
+spring:
+  application:
+    name: fw-control-app
+  # Настройка кодировки для HTTP запросов/ответов
+  http:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+  datasource:
+    url: jdbc:h2:file:./data/fwcontrol/db;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      continue-on-error: true
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+    database-platform: org.hibernate.dialect.H2Dialect
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.H2Dialect
+  h2:
+    console:
+      enabled: true
+
+serial:
+  port:
+    port-name: ""
+    baud-rate: 115200
+    request-timeout-ms: 80
+    max-retries: 3
+    retry-pause-ms: 5
+    queue-size: 16
+
+logging:
+  level:
+    com.shcherbstuff.fwcontrolapp: INFO
+    # Включить DEBUG для SerialPortManager для отладки трафика по серийному порту
+    com.shcherbstuff.fwcontrolapp.serial.SerialPortManager: DEBUG
+
+app:
+  users:
+    default-users:
+      - username: engineer
+        password: engineer123
+        role: ENGINEER
+      - username: artist
+        password: artist123
+        role: ARTIST
+      - username: pyrotech
+        password: pyrotech123
+        role: PYROTECH
+

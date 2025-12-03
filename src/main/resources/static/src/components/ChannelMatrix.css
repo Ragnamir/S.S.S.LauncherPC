@@ -1,0 +1,67 @@
+.channel-matrix {
+  position: relative;
+}
+
+.channel-matrix h3 {
+  margin-bottom: 20px;
+}
+
+.matrix-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.launcher-matrix h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.channels-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+
+.channel-cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.channel-cell:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+.channel-tooltip {
+  position: fixed;
+  pointer-events: none;
+  z-index: 1000;
+  background: rgba(0,0,0,0.9);
+  color: white;
+  padding: 12px;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  max-width: 300px;
+}
+
+.tooltip-content p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+
+
+
+
+

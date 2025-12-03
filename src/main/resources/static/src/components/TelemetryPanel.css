@@ -1,0 +1,75 @@
+.telemetry-panel h3 {
+  margin-bottom: 16px;
+}
+
+.launcher-status-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.launcher-status {
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border-left: 4px solid #ddd;
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.launcher-name {
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.online {
+  background: #28a745;
+  color: white;
+}
+
+.status-badge.offline {
+  background: #dc3545;
+  color: white;
+}
+
+.status-badge.unknown {
+  background: #6c757d;
+  color: white;
+}
+
+.status-details {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #666;
+}
+
+.battery-status.ok {
+  color: #28a745;
+}
+
+.battery-status.low {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.battery-status.unknown {
+  color: #6c757d;
+}
+
+
+
+
+
+

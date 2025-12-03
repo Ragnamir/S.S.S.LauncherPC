@@ -1,0 +1,6 @@
+#FileLock
+#Tue Nov 25 17:20:18 MSK 2025
+server=192.168.0.136\:64704
+hostName=host.docker.internal
+method=file
+id=19abb62f60e80fa2ec6af2375597508e6fc0abb2269

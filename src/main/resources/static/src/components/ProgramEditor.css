@@ -1,0 +1,45 @@
+.program-editor {
+  max-width: 900px;
+  width: 95%;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.editor-header h3 {
+  margin: 0;
+}
+
+.editor-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.step-form {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.step-form h4 {
+  margin-bottom: 16px;
+}
+
+.steps-list {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+
+
+
+
+

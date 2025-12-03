@@ -1,0 +1,39 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:test-fwcontrol;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    database-platform: org.hibernate.dialect.H2Dialect
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      continue-on-error: true
+
+serial:
+  port:
+    port-name: ""
+    baud-rate: 115200
+    request-timeout-ms: 80
+    max-retries: 3
+    retry-pause-ms: 5
+    queue-size: 16
+
+app:
+  users:
+    default-users: []
+
+logging:
+  level:
+    com.shcherbstuff.fwcontrolapp: INFO
+    org.springframework.security: WARN
+
+
+
+
+
+
